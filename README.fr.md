@@ -1,3 +1,23 @@
+![Présentation du projet DDF-350 USB Toolkit](artwork/ddf350-presentation-0.7.22.jpg)
+
+# DDF-350 USB Toolkit
+
+Une application Windows portable expérimentale pour personnaliser le dashboard d'une DumboRC DDF-350 et utiliser ses commandes sur PC en USB. Le visuel utilise une photo de la télécommande et une représentation de l'application.
+
+![Nouveautés de la version 0.7.22](artwork/ddf350-whats-new-0.7.22.jpg)
+
+### Version 0.7.22
+
+- Affichage de batterie basé sur la lecture de la radio sur batterie et indication USB pendant une connexion PC active. Choisis le type de batterie adapté dans la radio.
+- Attribution des voies CH1 à CH8 aux positions des presets et dashboard Precision 8.
+- Options expérimentales d'EXPO, de démarrage et d'arrêt personnalisés, et conversion de sons WAV en notes du buzzer.
+- Le changement de dashboard directement sur la radio a été retiré après des blocages. Un dashboard est installé par transfert.
+- La batterie, l'EXPO et les options de démarrage et d'arrêt restent à valider sur la radio. Les GIF personnalisés peuvent provoquer un blocage.
+
+[Release 0.7.22](https://github.com/Sleazymack/ddf350-usb-toolkit/releases/tag/v0.7.22) · **Le téléchargement portable est en cours d'ajout.**
+
+---
+
 # DDF-350 USB Toolkit · 0.7.7
 [English](README.md)
 

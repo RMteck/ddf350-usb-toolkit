@@ -1,3 +1,23 @@
+![DDF-350 USB Toolkit project presentation](artwork/ddf350-presentation-0.7.22.jpg)
+
+# DDF-350 USB Toolkit
+
+An experimental Windows portable app to customize a DumboRC DDF-350 dashboard and use its controls on a PC over USB. The illustration uses a photograph of the transmitter and a conceptual app display.
+
+![What is new in 0.7.22](artwork/ddf350-whats-new-0.7.22.jpg)
+
+### Version 0.7.22
+
+- Battery display uses the radio's battery reading on battery power and shows USB during an active PC connection. Select the correct battery type on the radio.
+- Assign CH1–CH8 to preset positions and use the Precision 8 dashboard.
+- Experimental steering and throttle EXPO, startup and shutdown customization, and WAV-to-buzzer melodies.
+- On-radio multi-dashboard switching was removed after startup freezes. Install one dashboard per transfer.
+- Hardware validation of the battery display, EXPO and lifecycle options remains pending. Custom GIF playback can freeze the radio.
+
+[Version 0.7.22 release](https://github.com/Sleazymack/ddf350-usb-toolkit/releases/tag/v0.7.22) · **The portable download is being added.**
+
+---
+
 # DDF-350 USB Toolkit · 0.7.7
 [Français](README.fr.md)
 
