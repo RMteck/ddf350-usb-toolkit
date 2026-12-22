@@ -14,14 +14,14 @@ An experimental Windows portable app to customize a DumboRC DDF-350 dashboard an
 - On-radio multi-dashboard switching was removed after startup freezes. Install one dashboard per transfer.
 - Hardware validation of the battery display, EXPO and lifecycle options remains pending. Custom GIF playback can freeze the radio.
 
-[Version 0.7.22 release](https://github.com/Sleazymack/ddf350-usb-toolkit/releases/tag/v0.7.22) · **The portable download is being added.**
+[Version 0.7.22 release](https://github.com/RMteck/ddf350-usb-toolkit/releases/tag/v0.7.22) · **The portable download is being added.**
 
 ---
 
 # DDF-350 USB Toolkit · 0.7.7
 [Français](README.fr.md)
 
-[Download Windows portable 0.7.7](https://github.com/Sleazymack/ddf350-usb-toolkit/releases/download/v0.7.7/DDF350-Portable-Public-v0.7.7.zip) · [Beta warning](BETA-WARNING.txt)
+[Download Windows portable 0.7.7](https://github.com/RMteck/ddf350-usb-toolkit/releases/download/v0.7.7/DDF350-Portable-Public-v0.7.7.zip) · [Beta warning](BETA-WARNING.txt)
 
 0.7.7 removes the GIF converter. Prepare the file externally; the app checks it, previews it and embeds its frames without resizing, palette reduction or timing changes. There is no imposed palette-color limit: colorful animations use the LCD's RGB565 format (up to 65,536 native shades). Files must be under 280 kB, 16–128 × 16–160 pixels with an even width, 2–20 frames, 200–1,000 ms per frame and no more than 4 seconds total. **GIFs can crash or freeze the transmitter even when they meet every requirement.** The warning remains visible before and after import. The new colorful player is tested in CPU emulation; hardware stability remains unverified.
 
